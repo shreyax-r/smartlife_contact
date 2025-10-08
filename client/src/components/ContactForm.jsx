@@ -22,22 +22,29 @@
  *  ✔️ Optional: Save the data to DB or file
  */
 
-
-import React, { useState } from "react";
+import React, { useState, useRef, useEffect } from "react";
 import "./ContactForm.css";
 
 export default function ContactForm() {
   const [formData, setFormData] = useState({ name: "", email: "", message: "" });
   const [status, setStatus] = useState(null);
+  const [show, setShow] = useState(false);
+  const ref = useRef();
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) setShow(true);
+    });
+
+    if (ref.current) observer.observe(ref.current);
+    return () => observer.disconnect();
+  }, []);
 
   const handleChange = e => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
-  const validateEmail = email => {
-    // Basic regex for email validation
-    return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-  };
+  const validateEmail = email => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
 
   const handleSubmit = async e => {
     e.preventDefault();
@@ -66,9 +73,13 @@ export default function ContactForm() {
   };
 
   return (
-    <section className="contact-form">
+    <section
+      ref={ref}
+      className={`contact-form ${show ? "show" : ""}`}
+    >
       <h2>SEND A MESSAGE</h2>
       <form onSubmit={handleSubmit} noValidate>
+        {/* Inputs */}
         <label htmlFor="name">Name</label>
         <input
           type="text"
@@ -78,7 +89,6 @@ export default function ContactForm() {
           value={formData.name}
           onChange={handleChange}
           required
-          autoFocus
         />
 
         <label htmlFor="email">Email</label>

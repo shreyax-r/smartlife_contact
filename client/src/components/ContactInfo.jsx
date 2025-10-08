@@ -1,5 +1,5 @@
 import React from 'react';
-import './ContactInfo.css'; // create this if not already
+import './ContactInfo.css';
 
 export default function ContactInfo() {
   return (

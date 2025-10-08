@@ -15,7 +15,7 @@ function App() {
       <main style={{ maxWidth: "900px", margin: "auto", padding: "1rem" }}>
         <ContactInfo />
         <Map />
-        <ContactForm />
+        <div id = "contact"><ContactForm /></div>
       </main>
       <Footer />
     </>

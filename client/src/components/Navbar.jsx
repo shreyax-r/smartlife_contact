@@ -7,7 +7,7 @@ const links = [
   { name: "Projects", url: "https://smartlifefoundation.org/projects", newTab: false },
   { name: "Jobs", url: "https://smart-jobs.org", newTab: true },
   { name: "Shops", url: "https://erp.smartlifefoundation.org/shop", newTab: true },
-  { name: "Contact", url: window.location.href, newTab: false }, 
+  { name: "Contact", url: "#contact" }
 ];
 
 const authLinks = [

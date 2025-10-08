@@ -6,7 +6,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: #ffffff; /* plain white */
+  background: #ffffff;
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
   z-index: 1000;
@@ -60,7 +60,7 @@
   display: flex;
   gap: 1.5rem;
   list-style: none;
-  margin: 0 auto; /* centers this UL */
+  margin: 0 auto;
   padding: 0;
 }
 
@@ -69,8 +69,8 @@
   gap: 1.5rem;
   list-style: none;
   margin-left: auto;
-  margin-right: 15px;
   padding-top: 15px;
+  margin-right: 50px;
 }
 
 .nav-links a {
@@ -103,7 +103,6 @@
   transform: translateY(-2px);
 }
 
-/* Responsive (optional) */
 @media (max-width: 768px) {
   .navbar {
     flex-direction: column;
