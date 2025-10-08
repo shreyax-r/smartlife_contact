@@ -1,6 +1,7 @@
 {
   "name": "smartlife-contact",
   "scripts": {
+    "postinstall": "cd client && npm install",
     "dev": "concurrently \"npm run dev --prefix client\" \"node server/server.js\""
   },
   "devDependencies": {
