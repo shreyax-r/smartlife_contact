@@ -1,0 +1,14 @@
+{
+  "name": "smartlife-contact",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix client\" \"node server/server.js\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "react-bootstrap": "^2.10.10",
+    "react-tsparticles": "^2.12.2"
+  }
+}

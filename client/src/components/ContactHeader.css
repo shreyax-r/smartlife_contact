@@ -1,0 +1,14 @@
+.contact-hero {
+  background: linear-gradient(45deg, #000000, #1c2b4d, #0d47a1, #2196f3);
+  color: white;
+  text-align: center;
+  padding: 5rem 1rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.contact-hero h1 {
+  font-size: 3rem;
+  margin: 0;
+  font-weight: 700;
+  text-shadow: 1px 1px 6px rgba(0,0,0,0.2);
+}
